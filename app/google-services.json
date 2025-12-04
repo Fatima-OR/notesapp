@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "707724791154",
+    "project_id": "notesapp-6f544",
+    "storage_bucket": "notesapp-6f544.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:707724791154:android:8c0412d9ff2a050b1de1eb",
+        "android_client_info": {
+          "package_name": "com.example.notesapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBUb_NlYp7nEOUt1cikvpzvILcQq2pDpng"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
